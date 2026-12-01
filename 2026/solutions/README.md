@@ -40,6 +40,12 @@ The Elves are preparing a giant Christmas train and have a list of container ID 
 
 Find the three most common IDs and multiply them together. In the example they are 76, 57 and 43, which gives 186276.
 
-**Approach:** count how often each ID appears with a `Counter`, then keep the three most frequent in a min-heap of `(frequency, id)`. Whenever the heap is full, `heappushpop` drops the least frequent entry, so the heap always holds the current top three. This takes O(n + u log k) time for n IDs, u unique IDs and k = 3, and O(u) space.
+### Part 2
 
-Solution: [`day_1_part_1.py`](day_1_part_1.py)
+The same problem, but for the least common IDs instead of the most common ones.
+
+### Approach
+
+Both parts share one solution. Count how often each ID appears with a `Counter`, then keep the top k in a heap of `(frequency, id)` of size k. A min-heap on `frequency` keeps the most frequent IDs (part 1). Pushing `-frequency` instead flips the order, so the same heap keeps the least frequent IDs (part 2). This takes O(n + u log k) time for n IDs, u unique IDs and k = 3, and O(u) space.
+
+Solution: [`day_1.py`](day_1.py)
