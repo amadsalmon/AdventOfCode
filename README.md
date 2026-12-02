@@ -6,7 +6,7 @@ My solutions and walkthroughs for [Advent of Code](https://adventofcode.com), th
 
 | Year | Puzzles | Solutions | Walkthrough |
 | ---- | ------- | --------- | ----------- |
-| [2026](https://adventofcode.com/2026) | Day 1 | [`2026/solutions`](2026/solutions) | [README](2026/solutions/README.md) |
+| [2026](https://adventofcode.com/2026) | Days 1 to 2 | [`2026/solutions`](2026/solutions) | [README](2026/solutions/README.md) |
 | [2025](https://adventofcode.com/2025) | Days 1 to 5 | [`2025/solutions`](2025/solutions) | [README](2025/solutions/README.md) |
 
 ## Repository layout
